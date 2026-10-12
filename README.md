@@ -17,7 +17,7 @@ Sitio web oficial y landing page para **Espacio Colinas** (enfoque actual: **Bar
     - **Corte Regular Adulto**: $150
     - **Corte Regular Niño**: $90
     - **Delineado Ceja**: $70
-  - Al seleccionar cualquier servicio, se genera dinámicamente el mensaje pre-llenado para agendar por WhatsApp al número **`+52 656 113 7420`**.
+  - Al seleccionar cualquier servicio, se genera dinámicamente el mensaje pre-llenado para agendar por WhatsApp al número **`+52 656 113 5960`**.
 - **Roadmap del Concepto 'Espacio Colinas'**:
   - **Etapa 1 (Activa)**: Barbería tradicional y contemporánea para caballeros.
   - **Etapa 2 (Próximamente)**: Salón de Belleza integral para damas.

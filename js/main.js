@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  const WHATSAPP_PHONE = '526561137420'; // +52 656 113 7420
+  const WHATSAPP_PHONE = '526561135960'; // +52 656 113 5960
   
   let currentService = {
     name: 'Corte Fade',
