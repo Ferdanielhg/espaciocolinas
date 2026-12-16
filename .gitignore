@@ -3,3 +3,15 @@
 .DS_Store
 Thumbs.db
 *.log
+
+# Original phone photos (full size, GPS metadata, photos of minors). The site uses the exports in assets/img.
+assets/newfotosv1/
+
+# Local design tooling (skills, hooks, QA output)
+.agents/
+.claude/
+.gemini/
+.impeccable/
+.taste-skill/
+.shots/
+skills-lock.json

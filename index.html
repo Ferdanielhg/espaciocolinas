@@ -1,563 +1,460 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-  <title>Espacio Colinas | Barbería en Ciudad Juárez, Chihuahua México</title>
-  <meta name="description"
-    content="Espacio Colinas: Barbería en Ciudad Juárez, Chihuahua México. Cortes fade, corte de barba, corte regular y afeitado tradicional. Reserva directa por WhatsApp.">
-  <meta name="keywords"
-    content="barbería ciudad juárez, barbería chihuahua méxico, corte fade juárez, corte de barba juárez, espacio colinas, mejor barbería ciudad juárez, cortes de hombre juarez">
-  <meta name="author" content="Espacio Colinas">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Barbería en Colinas del Norte, Ciudad Juárez | Espacio Colinas</title>
+  <meta name="description" content="Barbería en Colinas del Norte, Ciudad Juárez. Fade $220, barba $170, corte regular $100. Abierto los siete días. Agenda por WhatsApp.">
+  <link rel="canonical" href="https://www.espaciocolinas.com/">
+  <meta name="theme-color" content="#F1E7D8">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0D1816">
 
-  <!-- Geo Tags para SEO Local (Ciudad Juárez, Chihuahua, México) -->
-  <meta name="geo.region" content="MX-CHH">
-  <meta name="geo.placename" content="Ciudad Juárez, Chihuahua">
-  <meta name="geo.position" content="31.6904;-106.4245">
-  <meta name="ICBM" content="31.6904, -106.4245">
-
-  <!-- Open Graph / Redes Sociales -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="Espacio Colinas">
-  <meta property="og:title" content="Espacio Colinas | Barbería en Ciudad Juárez, Chihuahua México">
-  <meta property="og:description"
-    content="Barbería en Ciudad Juárez, Chihuahua México. Cortes fade, corte de barba, corte regular y estilo sin rodeos. Reserva directa por WhatsApp.">
-  <meta property="og:image" content="assets/herobarber.jpeg">
+  <meta property="og:url" content="https://www.espaciocolinas.com/">
+  <meta property="og:title" content="Barbería en Colinas del Norte | Espacio Colinas">
+  <meta property="og:description" content="Corte fade $220, barba $170, corte regular $100. Agenda por WhatsApp en Ciudad Juárez.">
+  <meta property="og:image" content="https://www.espaciocolinas.com/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Espacio Colinas, barbería en Colinas del Norte">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Barbería en Colinas del Norte | Espacio Colinas">
+  <meta name="twitter:description" content="Corte fade $220, barba $170, corte regular $100. Agenda por WhatsApp en Ciudad Juárez.">
+  <meta name="twitter:image" content="https://www.espaciocolinas.com/assets/img/og.jpg">
 
-  <!-- Google Analytics 4 (GA4) Tag -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/sorts-mill-goudy-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/yanone-kaffeesatz-200_700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/schibsted-grotesk-400_700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/img/hero-m.jpg" as="image" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" href="/assets/img/hero.jpg" as="image" media="(min-width: 768px)" imagesrcset="/assets/img/hero-900.jpg 960w, /assets/img/hero.jpg 1920w" imagesizes="100vw" fetchpriority="high">
+
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX', {
-      'send_page_view': true
-    });
+    document.documentElement.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
   </script>
+  <link rel="stylesheet" href="/css/site.css">
 
-  <!-- Schema.org JSON-LD para Google (SEO Local BarberShop) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BarberShop",
-    "name": "Espacio Colinas",
-    "image": "assets/herobarber.jpeg",
-    "telephone": "+526561135960",
-    "hasMap": "https://share.google/dy31i74f9MMFo2jnD",
-    "priceRange": "$$",
-    "currenciesAccepted": "MXN",
-    "paymentAccepted": "Efectivo, Transferencia",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Chemizo 10153, Colinas del Norte",
-      "addressLocality": "Ciudad Juárez",
-      "addressRegion": "Chihuahua",
-      "postalCode": "32674",
-      "addressCountry": "MX"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 31.6904,
-      "longitude": -106.4245
-    },
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "10:00",
-        "closes": "19:00"
+        "@type": "WebSite",
+        "@id": "https://www.espaciocolinas.com/#sitio",
+        "url": "https://www.espaciocolinas.com/",
+        "name": "Espacio Colinas",
+        "inLanguage": "es-MX",
+        "publisher": {
+          "@id": "https://www.espaciocolinas.com/#barberia"
+        }
       },
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Sunday",
-        "opens": "11:00",
-        "closes": "17:00"
-      }
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Menú de Barbería",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Corte Fade"
-          },
-          "price": "220",
-          "priceCurrency": "MXN"
+        "@type": "BarberShop",
+        "@id": "https://www.espaciocolinas.com/#barberia",
+        "name": "Espacio Colinas",
+        "url": "https://www.espaciocolinas.com/",
+        "description": "Barbería en Colinas del Norte, Ciudad Juárez. Corte fade, barba, corte regular, delineado de ceja y limpieza facial, con cita por WhatsApp o sin cita si hay silla libre.",
+        "image": [
+          "https://www.espaciocolinas.com/assets/img/og.jpg",
+          "https://www.espaciocolinas.com/assets/img/hero.jpg",
+          "https://www.espaciocolinas.com/assets/img/fachada.jpg",
+          "https://www.espaciocolinas.com/assets/img/lugar-sala.jpg",
+          "https://www.espaciocolinas.com/assets/img/corte-fade.jpg"
+        ],
+        "logo": "https://www.espaciocolinas.com/assets/img/logo-dark.png",
+        "telephone": "+526561135960",
+        "hasMap": "https://maps.google.com/?cid=6385333927133594714",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 31.6202604,
+          "longitude": -106.4653261
         },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Corte de Barba"
-          },
-          "price": "170",
-          "priceCurrency": "MXN"
+        "sameAs": [
+          "https://www.facebook.com/espaciocolinas",
+          "https://www.instagram.com/espaciocolinas/",
+          "https://maps.google.com/?cid=6385333927133594714",
+          "https://www.google.com/search?kgmid=/g/11zcw95fxj"
+        ],
+        "priceRange": "$40 a $220 MXN",
+        "currenciesAccepted": "MXN",
+        "paymentAccepted": "Efectivo, Transferencia",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Chemizo 10153, Colinas del Norte",
+          "addressLocality": "Ciudad Juárez",
+          "addressRegion": "Chihuahua",
+          "postalCode": "32674",
+          "addressCountry": "MX"
         },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Corte Regular"
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Colinas del Norte, Ciudad Juárez"
           },
-          "price": "100",
-          "priceCurrency": "MXN"
+          {
+            "@type": "City",
+            "name": "Ciudad Juárez"
+          }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "10:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "11:00",
+            "closes": "17:00"
+          }
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "name": "Agendar por WhatsApp",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20corte.",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          }
         },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Delineado Ceja"
-          },
-          "price": "40",
-          "priceCurrency": "MXN"
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Precios",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "price": "220",
+              "priceCurrency": "MXN",
+              "url": "https://www.espaciocolinas.com/#precios",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Corte Fade",
+                "description": "Desvanecido a la piel y detalle con navaja.",
+                "serviceType": "Barbería"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "170",
+              "priceCurrency": "MXN",
+              "url": "https://www.espaciocolinas.com/#precios",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Corte de Barba",
+                "description": "Perfilado, rebaje y delineado con navaja.",
+                "serviceType": "Barbería"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "100",
+              "priceCurrency": "MXN",
+              "url": "https://www.espaciocolinas.com/#precios",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Corte Regular",
+                "description": "A máquina o tijera, sin navaja. Adulto o niño.",
+                "serviceType": "Barbería"
+              }
+            },
+            {
+              "@type": "Offer",
+              "price": "40",
+              "priceCurrency": "MXN",
+              "url": "https://www.espaciocolinas.com/#precios",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Delineado de Ceja",
+                "description": "Limpieza y definición natural.",
+                "serviceType": "Barbería"
+              }
+            }
+          ]
         }
-      ]
-    }
+      }
+    ]
   }
   </script>
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/emblem_sun_transparent.png">
-
-  <!-- Fonts: Sorts Mill Goudy + Yanone Kaffeesatz + Outfit (Canva Brand Match) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Sorts+Mill+Goudy:ital@0;1&family=Yanone+Kaffeesatz:wght@400;500;600;700&display=swap"
-    rel="stylesheet">
-
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <!-- ========================================================================
-       HEADER
-       ======================================================================== -->
-  <header class="site-header" id="site-header">
-    <div class="container nav-container">
-      <a href="#inicio" class="brand-link" aria-label="Espacio Colinas">
-        <img src="assets/logo_banner_barberia_transparent.png" alt="Espacio Colinas Barbería" class="brand-logo-img">
+  <header class="site-header">
+    <div class="site-header__inner wrap">
+      <a class="brand" href="#inicio" aria-label="Espacio Colinas, barbería. Inicio">
+        <img class="brand__sun" src="/assets/img/sol-dark.png" alt="" width="440" height="429">
+        <span class="brand__name">Espacio Colinas</span>
       </a>
-
-      <nav aria-label="Navegación principal">
-        <ul class="nav-menu" id="nav-menu">
-          <li><a href="#horarios" class="nav-item-link">Horarios</a></li>
-          <li><a href="#servicios" class="nav-item-link">Menú</a></li>
-          <li><a href="#concepto" class="nav-item-link">El Espacio</a></li>
-          <li><a href="#contacto" class="nav-item-link">Contacto</a></li>
-        </ul>
-      </nav>
-
-      <div class="desktop-only">
-        <a href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas,%20quiero%20agendar%20una%20cita."
-          target="_blank" rel="noopener noreferrer" class="nav-cta-btn" id="nav-cta-btn">
-          <span>Agendar Cita</span>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__link draw" href="#precios">Precios</a>
+        <a class="nav__link draw" href="#como-llegar">Cómo llegar</a>
+        <a class="btn btn--small" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener" data-fill>
+          <span class="btn__fill" aria-hidden="true"></span>
+          <span class="roll"><span>Agendar</span><span aria-hidden="true">Agendar</span></span>
         </a>
-      </div>
-
-      <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Abrir menú" aria-expanded="false">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
+      </nav>
     </div>
   </header>
 
-  <!-- ========================================================================
-       HERO (EDITORIAL, CINEMATIC & MINIMALIST)
-       ======================================================================== -->
-  <section class="hero-section" id="inicio">
-    <div class="hero-bg-wrapper">
-      <img src="assets/herobarber.jpeg" alt="Espacio Colinas Barbería en Ciudad Juárez" class="hero-bg-img">
-    </div>
+  <main id="main" tabindex="-1">
 
-    <!-- Architectural watermark arch -->
-    <div class="hero-emblem-crop" aria-hidden="true">
-      <img src="assets/emblem_sun_light.png" alt="" class="hero-emblem-img">
-    </div>
+    <section class="hero" id="inicio" data-sky="dia" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <div class="hero__photo">
+          <picture>
+            <source media="(max-width: 767px)" srcset="/assets/img/hero-m.jpg" width="660" height="960">
+            <img data-critical
+              src="/assets/img/hero.jpg"
+              srcset="/assets/img/hero-900.jpg 960w, /assets/img/hero.jpg 1920w"
+              sizes="100vw" width="1920" height="922"
+              alt="Estaciones de madera con espejos iluminados y la fila de sillas de barbero de Espacio Colinas"
+              fetchpriority="high">
+          </picture>
+        </div>
 
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-kicker">Est. 2026 · Ciudad Juárez, Chihuahua</div>
+        <div class="sky" data-sky-layers aria-hidden="true">
+          <div class="sky__day"></div>
+          <div class="sky__gold"></div>
+          <div class="sky__dusk"></div>
+        </div>
+        <div class="glow" data-glow aria-hidden="true">
+          <div class="glow__day"></div>
+          <div class="glow__gold"></div>
+        </div>
 
-        <div class="hero-brand-lockup">
-          <img src="assets/emblem_sun_light.png" alt="Espacio Colinas" class="hero-brand-emblem-left">
-          <div class="hero-brand-text">
-            <h1 class="hero-headline">ESPACIO COLINAS</h1>
-            <a href="https://share.google/dy31i74f9MMFo2jnD" target="_blank" rel="noopener noreferrer"
-              class="hero-location-link" title="Abrir ubicación en Google Maps">
-              <span>Chemizo 10153, Colinas del Norte</span>
+        <div class="sun" data-sun aria-hidden="true">
+          <div class="sun__rays"><img src="/assets/img/sol-light.png" alt="" width="440" height="429" fetchpriority="low"></div>
+        </div>
+
+        <div class="land" data-land>
+          <svg class="ridge ridge--far" data-ridge="far" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 92 C 120 60 220 40 330 58 S 560 112 700 76 S 920 18 1060 42 S 1300 96 1440 64 V160 H0 Z"/></svg>
+          <svg class="ridge ridge--mid" data-ridge="mid" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 118 C 160 96 260 70 420 92 S 700 138 860 104 S 1120 66 1260 90 S 1400 116 1440 108 V160 H0 Z"/></svg>
+          <svg class="ridge ridge--near" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 70 C 200 34 380 30 560 56 S 900 96 1100 62 S 1360 40 1440 52 V120 H0 Z"/></svg>
+
+          <div class="land__body">
+            <div class="wrap hero__grid">
+              <div class="hero__copy">
+                <h1 class="hero__title" id="hero-title"><span>Barbería en Colinas del Norte</span></h1>
+                <p class="hero__lede" data-rise style="--d: .5s">Fade, barba, corte regular y ceja en Ciudad Juárez. Con cita por WhatsApp o llegando, si hay silla libre.</p>
+                <div class="hero__actions" data-rise style="--d: .62s">
+                  <a class="btn" id="hero-cta" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20corte." target="_blank" rel="noopener" data-fill>
+                    <span class="btn__fill" aria-hidden="true"></span>
+                    <span class="roll"><span>Agendar por WhatsApp</span><span aria-hidden="true">Agendar por WhatsApp</span></span>
+                    <span class="btn__arrow" aria-hidden="true">→</span>
+                  </a>
+                  <a class="link" href="#precios">Ver precios</a>
+                </div>
+              </div>
+              <div class="hero__status" data-rise style="--d: .74s">
+                <p class="status" data-status aria-live="polite">Abrimos los siete días.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="precios" id="precios" data-sky="dia" aria-labelledby="precios-title">
+      <div class="wrap">
+        <div class="precios__head">
+          <h2 class="precios__title" id="precios-title" data-split="lines">Precios</h2>
+          <p class="precios__hint">Elige un servicio y WhatsApp se abre con el mensaje listo.</p>
+        </div>
+        <ul class="index" role="list">
+          <li>
+            <a class="index__row" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20Corte%20Fade%20(%24220)." target="_blank" rel="noopener">
+              <span class="index__band" aria-hidden="true"></span>
+              <span class="index__name">Corte Fade</span>
+              <span class="index__desc">Desvanecido a la piel y detalle con navaja.</span>
+              <span class="index__price">$220</span>
+              <span class="index__arrow" aria-hidden="true">→</span>
             </a>
-          </div>
-        </div>
-
-        <div class="hero-actions">
-          <a href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas,%20quiero%20agendar%20cita%20para%20un%20corte."
-            target="_blank" rel="noopener noreferrer" class="btn btn-hero-luxury" id="hero-wa-btn">
-            <span>Agendar Cita vía WhatsApp</span>
-          </a>
-          <a href="#servicios" class="hero-secondary-link" id="hero-menu-link">
-            <span>Ver Menú (04)</span>
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Minimalist Scroll Cue -->
-    <a href="#horarios" class="hero-scroll-cue" aria-label="Desplazar hacia horarios">
-      <span class="scroll-cue-text">EXPLORAR</span>
-      <span class="scroll-cue-line"></span>
-    </a>
-  </section>
-
-  <!-- ========================================================================
-       HORARIOS & CITAS (ARCHITECTURAL 3-COLUMN RIBBON)
-       ======================================================================== -->
-  <section class="section-schedule" id="horarios">
-    <div class="container">
-      <div class="schedule-grid-ribbon">
-
-        <!-- Column 1: Horarios -->
-        <div class="schedule-col">
-          <div>
-            <div class="schedule-col-kicker">01 / Atención</div>
-            <h2 class="schedule-col-title">Horarios de Servicio</h2>
-          </div>
-          <div class="schedule-col-hours">
-            <span>Lunes a Sábado: 10:00 — 19:00</span>
-            <span>Domingo: 11:00 — 17:00</span>
-          </div>
-        </div>
-
-        <!-- Column 2: Ubicación -->
-        <div class="schedule-col">
-          <div>
-            <div class="schedule-col-kicker">02 / Ubicación</div>
-            <h3 class="schedule-col-title">Colinas del Norte</h3>
-            <p class="schedule-col-desc">Chemizo 10153 · 32674 Juárez, Chihuahua.</p>
-          </div>
-          <a href="https://share.google/dy31i74f9MMFo2jnD" target="_blank" rel="noopener noreferrer"
-            class="link-editorial" title="Abrir en Google Maps">
-            <span>Abrir en Google Maps</span>
-          </a>
-        </div>
-
-        <!-- Column 3: Formato -->
-        <div class="schedule-col">
-          <div>
-            <div class="schedule-col-kicker">03 / Recepción</div>
-            <h3 class="schedule-col-title">Cita o Llegada Libre</h3>
-            <p class="schedule-col-desc">Atendemos con cita previa o conforme llegas si hay silla libre.</p>
-          </div>
-          <a href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas,%20quiero%20agendar%20una%20cita."
-            target="_blank" rel="noopener noreferrer" class="link-editorial" id="top-schedule-wa-btn">
-            <span>WhatsApp: 656 113 5960</span>
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       SERVICES & MENU (EDITORIAL ATELIER PRICE LIST)
-       ======================================================================== -->
-  <section class="section services-section" id="servicios">
-    <div class="container">
-      <div class="services-layout">
-
-        <!-- Left Column: Editorial Concierge Card -->
-        <div class="services-sticky-col">
-          <span class="label-tag">Menú de Servicios</span>
-          <h2 class="section-title">Servicios &amp; Tarifas</h2>
-          <p class="section-desc">
-            Cortes limpios, trabajo de navaja y perfilado en Ciudad Juárez. Excelente técnica a un precio justo.
-          </p>
-
-          <div class="concierge-card">
-            <div class="concierge-kicker">Selección Actual</div>
-            <div class="concierge-service-name" id="selected-service-name">Corte Fade</div>
-            <div class="concierge-price" id="selected-service-price">$220</div>
-
-            <a href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas,%20deseo%20agendar%20cita%20para:%20Corte%20Fade%20($220)."
-              target="_blank" rel="noopener noreferrer" class="btn btn-atelier" id="services-booking-btn">
-              <span>Confirmar vía WhatsApp</span>
+          </li>
+          <li>
+            <a class="index__row" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20Corte%20de%20Barba%20(%24170)." target="_blank" rel="noopener">
+              <span class="index__band" aria-hidden="true"></span>
+              <span class="index__name">Corte de Barba</span>
+              <span class="index__desc">Perfilado, rebaje y delineado con navaja.</span>
+              <span class="index__price">$170</span>
+              <span class="index__arrow" aria-hidden="true">→</span>
             </a>
-
-            <div class="concierge-note">
-              Atención con cita o según disponibilidad al llegar.
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column: Editorial Price Rows -->
-        <div class="services-list-container" role="radiogroup" aria-label="Lista de servicios">
-
-          <!-- Item 1: Corte Fade -->
-          <div class="service-card selected" data-name="Corte Fade" data-price="$220" tabindex="0">
-            <div class="service-card-left">
-              <span class="service-index">01</span>
-              <div class="service-text-group">
-                <span class="service-title">Corte Fade</span>
-                <span class="service-desc">Desvanecidos a la piel y cortes con navaja que requieren detalle y técnica.</span>
-              </div>
-            </div>
-            <div class="service-card-right">
-              <span class="service-cost">$220</span>
-            </div>
-          </div>
-
-          <!-- Item 2: Corte de Barba -->
-          <div class="service-card" data-name="Corte de Barba" data-price="$170" tabindex="0">
-            <div class="service-card-left">
-              <span class="service-index">02</span>
-              <div class="service-text-group">
-                <span class="service-title">Corte de Barba</span>
-                <span class="service-desc">Perfilado, rebaje y delineado con navaja.</span>
-              </div>
-            </div>
-            <div class="service-card-right">
-              <span class="service-cost">$170</span>
-            </div>
-          </div>
-
-          <!-- Item 3: Corte Regular -->
-          <div class="service-card" data-name="Corte Regular" data-price="$100" tabindex="0">
-            <div class="service-card-left">
-              <span class="service-index">03</span>
-              <div class="service-text-group">
-                <span class="service-title">Corte Regular</span>
-                <span class="service-desc">Cortes tradicionales a máquina o tijera (sin navaja ni desvanecidos). Para adulto o niño.</span>
-              </div>
-            </div>
-            <div class="service-card-right">
-              <span class="service-cost">$100</span>
-            </div>
-          </div>
-
-          <!-- Item 4: Delineado Ceja -->
-          <div class="service-card" data-name="Delineado Ceja" data-price="$40" tabindex="0">
-            <div class="service-card-left">
-              <span class="service-index">04</span>
-              <div class="service-text-group">
-                <span class="service-title">Delineado Ceja</span>
-                <span class="service-desc">Limpieza y definición natural con navaja.</span>
-              </div>
-            </div>
-            <div class="service-card-right">
-              <span class="service-cost">$40</span>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Architectural Brand Crest Divider -->
-  <div class="brand-crest-divider" aria-hidden="true">
-    <span class="crest-line"></span>
-    <img src="assets/emblem_sun_transparent.png" alt="Espacio Colinas" class="crest-emblem">
-    <span class="crest-line"></span>
-  </div>
-
-  <!-- ========================================================================
-       CONCEPT: EL ESPACIO (MANIFIESTO EN 3 ETAPAS)
-       ======================================================================== -->
-  <section class="concept-section section-dark" id="concepto">
-    <img src="assets/emblem_sun_light.png" alt="" class="concept-watermark" aria-hidden="true">
-    <div class="container">
-      <div class="section-header">
-        <span class="label-tag">El Proyecto</span>
-        <h2 class="section-title">Espacio Colinas en 3 Etapas</h2>
-        <p class="section-desc">
-          Comenzamos con el oficio de la barbería. Nuevas disciplinas y espacios se sumarán gradualmente.
-        </p>
-      </div>
-
-      <div class="concept-grid">
-
-        <!-- Stage I -->
-        <div class="concept-card">
-          <div class="concept-num">I</div>
-          <div class="concept-status-line">
-            <span class="concept-status-dot"></span>
-            <span>Etapa Activa</span>
-          </div>
-          <h3 class="concept-card-title">Barbería</h3>
-          <p class="concept-card-desc">
-            Cortes clásicos, técnica fade, perfilado de barba y cuidado personal masculino. Nuestro espacio de partida
-            en Colinas del Norte.
-          </p>
-        </div>
-
-        <!-- Stage II -->
-        <div class="concept-card muted">
-          <div class="concept-num">II</div>
-          <div class="concept-status-line">
-            <span class="concept-status-dot"></span>
-            <span>En Desarrollo</span>
-          </div>
-          <h3 class="concept-card-title">Expansión</h3>
-          <p class="concept-card-desc">
-            Incorporación de nuevas áreas y disciplinas complementarias al espacio. Próximamente revelaremos los
-            detalles.
-          </p>
-        </div>
-
-        <!-- Stage III -->
-        <div class="concept-card muted">
-          <div class="concept-num">III</div>
-          <div class="concept-status-line">
-            <span class="concept-status-dot"></span>
-            <span>Futuro Próximo</span>
-          </div>
-          <h3 class="concept-card-title">Punto de Encuentro</h3>
-          <p class="concept-card-desc">
-            La culminación de la visión: un punto de encuentro para el estilo, la calma y la comunidad en Ciudad Juárez.
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       EDITORIAL PHOTOGRAPHY SPREAD
-       ======================================================================== -->
-  <section class="gallery-section">
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img src="assets/barberiareal.jpeg" alt="Espacio Colinas Barbería en Ciudad Juárez" class="gallery-img"
-          loading="lazy">
-        <span class="gallery-caption">Fig. 01 — Interior &amp; Estaciones Clásicas</span>
-      </div>
-      <div class="gallery-item">
-        <img src="assets/barberiareal2.jpeg" alt="Instalaciones Espacio Colinas Barbería" class="gallery-img"
-          loading="lazy">
-        <span class="gallery-caption">Fig. 02 — Ambiente &amp; Detalle</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       CONTACT & LOCATION
-       ======================================================================== -->
-  <section class="section contact-section" id="contacto">
-    <div class="container">
-      <div class="contact-layout">
-
-        <div>
-          <span class="label-tag">Ubicación &amp; Citas</span>
-          <h2 class="section-title">Visítanos en Ciudad Juárez</h2>
-          <p class="section-desc">
-            Atendemos con cita previa para garantizar tu horario, o bien conforme vas llegando si hay silla disponible.
-          </p>
-
-          <div class="contact-info-list">
-            <div class="contact-info-row">
-              <div class="contact-info-label">Dirección</div>
-              <div class="contact-info-value">
-                Chemizo 10153, Colinas del Norte<br>
-                32674 Juárez, Chihuahua México
-              </div>
-              <a href="https://share.google/dy31i74f9MMFo2jnD" target="_blank" rel="noopener noreferrer"
-                class="link-maps-editorial" title="Abrir en Google Maps">
-                <span>Abrir en Google Maps</span>
-              </a>
-            </div>
-
-            <div class="contact-info-row">
-              <div class="contact-info-label">Horarios de Atención</div>
-              <div class="contact-info-value">
-                Lunes a Sábado: 10:00 AM — 7:00 PM<br>
-                Domingo: 11:00 AM — 5:00 PM
-              </div>
-            </div>
-
-            <div class="contact-info-row">
-              <div class="contact-info-label">WhatsApp Directo</div>
-              <div class="contact-info-value">
-                +52 656 113 5960
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Atelier Concierge Card -->
-        <div class="contact-atelier-card">
-          <div class="contact-card-kicker">Reserva Directa</div>
-          <h3>¿Listo para tu corte?</h3>
-          <p>Escríbenos directamente para apartar tu lugar o verificar disponibilidad en el momento.</p>
-          <a href="tel:+526561135960" class="phone-editorial-link">656 113 5960</a>
-          <div class="contact-buttons-stack">
-            <a href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas,%20quiero%20agendar%20cita."
-              target="_blank" rel="noopener noreferrer" class="btn btn-hero-luxury" id="contact-wa-btn">
-              <span>Escribir por WhatsApp</span>
+          </li>
+          <li>
+            <a class="index__row" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20Corte%20Regular%20(%24100)." target="_blank" rel="noopener">
+              <span class="index__band" aria-hidden="true"></span>
+              <span class="index__name">Corte Regular</span>
+              <span class="index__desc">A máquina o tijera, sin navaja. Adulto o niño.</span>
+              <span class="index__price">$100</span>
+              <span class="index__arrow" aria-hidden="true">→</span>
             </a>
-            <a href="https://share.google/dy31i74f9MMFo2jnD" target="_blank" rel="noopener noreferrer"
-              class="btn btn-outline-white" id="contact-maps-btn">
-              <span>Cómo Llegar en Google Maps</span>
+          </li>
+          <li>
+            <a class="index__row" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20Delineado%20de%20Ceja%20(%2440)." target="_blank" rel="noopener">
+              <span class="index__band" aria-hidden="true"></span>
+              <span class="index__name">Delineado Ceja</span>
+              <span class="index__desc">Limpieza y definición natural.</span>
+              <span class="index__price">$40</span>
+              <span class="index__arrow" aria-hidden="true">→</span>
             </a>
-          </div>
-        </div>
+          </li>
+        </ul>
+        <p class="precios__note">Pago en efectivo o transferencia.</p>
+      </div>
+    </section>
 
+    <section class="cortes" id="cortes" data-sky="dia" aria-labelledby="cortes-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="head__title" id="cortes-title" data-split="lines">Cortes</h2>
+        <p class="head__hint">Fades, barbas y limpieza facial, hechos en estas sillas.</p>
+      </div>
+      <ul class="cortes__grid" role="list">
+        <li><img class="cortes__img" src="/assets/img/corte-fade.jpg" srcset="/assets/img/corte-fade-600.jpg 600w, /assets/img/corte-fade.jpg 1000w" sizes="(min-width: 768px) 23vw, 46vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Corte fade con barba, visto de perfil"></li>
+        <li><img class="cortes__img" src="/assets/img/corte-barba.jpg" srcset="/assets/img/corte-barba-600.jpg 600w, /assets/img/corte-barba.jpg 1000w" sizes="(min-width: 768px) 23vw, 46vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Barba perfilada y delineada, cliente recostado en la silla"></li>
+        <li><img class="cortes__img" src="/assets/img/corte-navaja.jpg" srcset="/assets/img/corte-navaja-600.jpg 600w, /assets/img/corte-navaja.jpg 1000w" sizes="(min-width: 768px) 23vw, 46vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Barbera perfilando la barba con navaja"></li>
+        <li><img class="cortes__img" src="/assets/img/corte-facial.jpg" srcset="/assets/img/corte-facial-600.jpg 600w, /assets/img/corte-facial.jpg 1000w" sizes="(min-width: 768px) 23vw, 46vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Limpieza facial en la silla de barbero"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BARBEROS: restore when the portraits and names arrive.
+  <section class="barberos" id="barberos" data-sky="dia" aria-labelledby="barberos-title">
+    <div class="wrap barberos__grid">
+      <div class="barberos__intro">
+        <h2 class="head__title" id="barberos-title" data-split="lines">Quién te corta</h2>
+        <p class="head__hint">Pide a tu barbero por su nombre cuando escribas por WhatsApp.</p>
+      </div>
+      <!- - PLACEHOLDER: one figure per barber. Portrait 4:5, at the station, natural light. Replace the name. - ->
+      <figure class="barbero">
+        <div class="slot" data-placeholder role="img" aria-label="Foto pendiente: Retrato del barbero">
+            <img src="/assets/img/sol-light.png" alt="" width="440" height="429" loading="lazy">
+            <span class="slot__label">Retrato del barbero</span>
+          </div>
+        <figcaption><span class="barbero__name" data-placeholder>Nombre</span><span class="barbero__role">Barbero</span></figcaption>
+      </figure>
+      <figure class="barbero">
+        <div class="slot" data-placeholder role="img" aria-label="Foto pendiente: Retrato del barbero">
+            <img src="/assets/img/sol-light.png" alt="" width="440" height="429" loading="lazy">
+            <span class="slot__label">Retrato del barbero</span>
+          </div>
+        <figcaption><span class="barbero__name" data-placeholder>Nombre</span><span class="barbero__role">Barbero</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  -->
+
+  <section class="sala" id="el-lugar" data-sky="tarde" aria-labelledby="sala-title">
+    <div class="wrap">
+      <h2 class="head__title sala__title" id="sala-title" data-split="lines">El lugar</h2>
+      <div class="mosaic" data-reveal="clip">
+        <figure class="mosaic__item mosaic__item--wide">
+          <img src="/assets/img/lugar-sala.jpg" srcset="/assets/img/lugar-sala-900.jpg 900w, /assets/img/lugar-sala.jpg 1600w" sizes="(min-width: 768px) 50vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Vista amplia de la sala con las estaciones de madera, espejos iluminados, lámparas y la sala de espera al fondo" data-parallax="0.04">
+        </figure>
+        <figure class="mosaic__item">
+          <img src="/assets/img/lugar-frasco.jpg" width="800" height="1067" loading="lazy" decoding="async" alt="Frasco de desinfección para peines sobre la estación de madera" data-parallax="0.04">
+        </figure>
+        <figure class="mosaic__item">
+          <img src="/assets/img/lugar-silla.jpg" width="800" height="1067" loading="lazy" decoding="async" alt="Silla de barbero en primer plano con la sala al fondo" data-parallax="0.04">
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- ========================================================================
-       FOOTER
-       ======================================================================== -->
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <img src="assets/logo_banner_barberia_light.png" alt="Espacio Colinas" class="footer-logo">
-      <img src="assets/emblem_sun_light.png" alt="" class="footer-crest" aria-hidden="true">
-      <div>&copy; 2026 Espacio Colinas. Todos los derechos reservados.</div>
-      <div style="display:flex; gap: 1.5rem; flex-wrap: wrap;">
-        <a href="https://share.google/dy31i74f9MMFo2jnD" target="_blank" rel="noopener noreferrer"
-          style="color:var(--color-gold);">
-          Google Maps
-        </a>
-        <span>WhatsApp: +52 656 113 5960</span>
+  <section class="lugar" id="como-llegar" data-sky="tarde" aria-labelledby="lugar-title">
+    <div class="wrap">
+      <h2 class="lugar__title" id="lugar-title">Cómo llegar</h2>
+      <p class="poster" data-words><a href="https://maps.app.goo.gl/7uWavsPmLHYtgjT38" target="_blank" rel="noopener">Chemizo 10153, Colinas del Norte</a></p>
+      <p class="lugar__city">32674 Ciudad Juárez, Chihuahua · <a class="link" href="https://maps.app.goo.gl/7uWavsPmLHYtgjT38" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
+      <div class="lugar__grid">
+        <figure class="frame frame--main" data-reveal="clip">
+          <img src="/assets/img/fachada.jpg" srcset="/assets/img/fachada-900.jpg 900w, /assets/img/fachada.jpg 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Fachada de Espacio Colinas en la calle Chemizo, con la bandera de servicios en la entrada" data-parallax="0.05">
+        </figure>
+        <div class="details">
+          <div class="details__block">
+            <h3 class="details__label">Horario</h3>
+            <ul class="hours" role="list">
+              <li data-days="1,2,3,4,5,6"><span>Lunes a sábado</span><span>10:00 a 19:00</span></li>
+              <li data-days="0"><span>Domingo</span><span>11:00 a 17:00</span></li>
+            </ul>
+          </div>
+          <div class="details__block">
+            <h3 class="details__label">WhatsApp y teléfono</h3>
+            <p><a class="link" href="tel:+526561135960">656 113 5960</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="finale" id="contacto" aria-labelledby="finale-title">
+    <div class="finale__horizon" aria-hidden="true">
+      <div class="finale__sun" data-sunset><img src="/assets/img/sol-light.png" alt="" width="512" height="500" loading="lazy"></div>
+      <svg class="finale__ridge" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false"><path d="M0 120 C 180 70 320 60 480 96 S 760 168 940 120 S 1240 52 1440 94 V200 H0 Z"/></svg>
+    </div>
+    <div class="finale__body">
+      <div class="wrap">
+        <p class="finale__status" data-status-next>Te esperamos en Colinas del Norte.</p>
+        <h2 class="finale__title" id="finale-title">
+          <a class="finale__cta" id="finale-cta" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20corte." target="_blank" rel="noopener">
+            <span class="finale__cta-text">Agenda tu corte</span>
+            <span class="finale__cta-arrow" aria-hidden="true">→</span>
+          </a>
+        </h2>
+        <div class="finale__base">
+          <p class="brand brand--light">
+            <img class="brand__sun" src="/assets/img/sol-light.png" alt="" loading="lazy" width="440" height="429">
+            <span class="brand__name">Espacio Colinas</span>
+            <span class="brand__kind">Barbería</span>
+          </p>
+          <p class="finale__social"><a class="link" href="https://www.instagram.com/espaciocolinas/" target="_blank" rel="noopener me">Instagram</a><a class="link" href="https://www.facebook.com/espaciocolinas" target="_blank" rel="noopener me">Facebook</a></p>
+          <p class="finale__line">Chemizo 10153, Colinas del Norte, Ciudad Juárez<br>© 2026 Espacio Colinas</p>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================
-       MOBILE FLOATING CONCIERGE DOCK (FROSTED GLASS PILL)
-       ======================================================================== -->
-  <aside class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Reserva rápida móvil">
-    <div class="mobile-bar-details">
-      <div class="mobile-bar-kicker">
-        <span class="mobile-bar-brand">ESPACIO COLINAS</span>
-        <span style="opacity:0.4; font-size:0.7rem;">·</span>
-        <span class="mobile-bar-price" id="mobile-bar-price">$220</span>
-      </div>
-      <div class="mobile-bar-service" id="mobile-bar-service">Corte Fade</div>
-    </div>
-    <a href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas,%20deseo%20agendar%20cita%20para:%20Corte%20Fade%20($220)."
-      target="_blank" rel="noopener noreferrer" class="mobile-bar-btn" id="mobile-bar-btn">
-      <span>Agendar</span>
+  <div class="bookbar" data-bookbar>
+    <a class="btn btn--block" href="https://wa.me/526561135960?text=Hola%20Espacio%20Colinas%2C%20quiero%20agendar%20un%20corte." target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+      <span class="btn__fill" aria-hidden="true"></span>
+      <span class="roll"><span>Agendar por WhatsApp</span><span aria-hidden="true">Agendar por WhatsApp</span></span>
     </a>
-  </aside>
+  </div>
 
-  <script src="js/main.js"></script>
+  <script>
+    /* Motion scripts load after the hero photo, so they never compete with the first paint.
+       If they never arrive, the page drops to its static version. */
+    (function () {
+      var files = ['/js/vendor/gsap.min.js', '/js/vendor/ScrollTrigger.min.js', '/js/vendor/SplitText.min.js', '/js/vendor/lenis.min.js', '/js/site.js'];
+      var started = false;
+      function go() {
+        if (started) return; started = true;
+        files.forEach(function (src) { var s = document.createElement('script'); s.src = src; s.async = false; document.body.appendChild(s); });
+      }
+      function afterPaint() { requestAnimationFrame(function () { setTimeout(go, 60); }); }
+      var img = document.querySelector('[data-critical]');
+      if (img && !img.complete) { img.addEventListener('load', afterPaint); img.addEventListener('error', go); setTimeout(go, 3000); } else afterPaint();
+      setTimeout(function () { if (!window.__colinas) document.documentElement.classList.remove('motion'); }, 8000);
+    })();
+  </script>
 </body>
-
 </html>

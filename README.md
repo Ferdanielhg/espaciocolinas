@@ -1,84 +1,58 @@
-# Espacio Colinas - Landing Page Oficial
+# Espacio Colinas · Barbería
 
-Sitio web oficial y landing page para **Espacio Colinas** (enfoque actual: **Barbería**), desarrollado con tecnologías web estándar modernas (HTML5, Vanilla CSS3 y JavaScript), diseñado Mobile-First y listo para desplegarse en **Vercel** o cualquier hosting estático.
+Sitio de una sola página para Espacio Colinas, barbería en Colinas del Norte, Ciudad Juárez.
+HTML, CSS y JavaScript estáticos, publicado en Vercel (https://www.espaciocolinas.com).
 
----
+## Concepto: Cerro y sol
 
-## 💈 Características Principales
+El día de la barbería es el día del sol sobre los cerros de Juárez. El sol del logo se acomoda
+en su arco según la hora real en Ciudad Juárez y el horario de la barbería, sale de detrás de
+los cerros al cargar y se mete al hacer scroll. El pie de página es de noche y dice cuándo
+volvemos a abrir. Detalles del sistema en [DESIGN.md](DESIGN.md); datos del negocio en
+[PRODUCT.md](PRODUCT.md).
 
-- **Identidad de Marca Oficial de Canva**:
-  - Logotipos oficiales transparentes extraídos en alta resolución (`assets/logo_banner_barberia_transparent.png`, `assets/emblem_sun_transparent.png`).
-  - Paleta cromática original: Lino Hueso (`#FAF9F5`), Verde Bosque Pizarra (`#1A302D`), Bronce Terracota (`#9E6A4B`) y Oro Champaña (`#C89D5C`).
-  - Tipografías elegantes (*Playfair Display*, *Cinzel*, *Outfit*).
-- **Menú Interactivo de Barbería**:
-  - Precios reales extraídos del diseño original:
-    - **Corte Fade**: $220 *(Destacado)*
-    - **Corte de Barba**: $170
-    - **Corte Regular Adulto**: $150
-    - **Corte Regular Niño**: $90
-    - **Delineado Ceja**: $70
-  - Al seleccionar cualquier servicio, se genera dinámicamente el mensaje pre-llenado para agendar por WhatsApp al número **`+52 656 113 5960`**.
-- **Roadmap del Concepto 'Espacio Colinas'**:
-  - **Etapa 1 (Activa)**: Barbería tradicional y contemporánea para caballeros.
-  - **Etapa 2 (Próximamente)**: Salón de Belleza integral para damas.
-  - **Etapa 3 (En Planeación)**: Café de especialidad y terraza lounge.
-- **Experiencia 100% Móvil (Mobile-First)**:
-  - Barra inferior fija (*Sticky Thumb Bar*) para agendar con un solo toque desde el smartphone.
-  - Menú hamburguesa fluido.
-  - Tiempos de carga ultrarrápidos (0 dependencias pesadas, < 100kb de código).
-- **Configurado para Vercel**:
-  - Incluye `vercel.json` con encabezados de seguridad y caché optimizada.
+## Estructura
 
----
+```
+index.html          la página
+404.html            página no encontrada (de noche)
+css/site.css        tokens, componentes y responsive
+js/site.js          motor de movimiento: scroll suave, revelados y el sol
+js/vendor/          GSAP 3.15 (ScrollTrigger, SplitText) y Lenis 1.3, sin build
+fonts/              Sorts Mill Goudy (títulos), Yanone Kaffeesatz (subtítulos), Schibsted Grotesk (texto)
+assets/img/         fotos comprimidas, logo, sol, favicon, og.jpg
+favicon.svg, robots.txt, sitemap.xml, vercel.json
+```
 
-## 🚀 Cómo Subir a GitHub y Desplegar en Vercel
+## Editar
 
-### Paso 1: Inicializar repositorio Git local
+- Precios, textos y enlaces de WhatsApp: `index.html` (sección `#precios`). Si cambia un
+  precio, cámbialo también en el JSON-LD del `<head>` y en el mensaje del enlace.
+- Horario: `index.html` y la tabla `HOURS` al inicio de `js/site.js` (minutos desde medianoche).
+- Fotos: reemplaza los archivos en `assets/img/` con el mismo nombre y proporción.
+  La foto del inicio (`hero.jpg`, `hero-900.jpg`, `hero-m.jpg`) es de muestra (CC0, Wikimedia Commons):
+  hay que sustituirla por una foto propia de la barbería antes de publicar.
+- Para ver el cielo a otra hora: `http://127.0.0.1:4400/?hora=18:30` (opcional `&dia=0` para domingo).
 
-Abre tu terminal en la carpeta del proyecto y ejecuta:
+## Ver en local
+
+Las rutas empiezan en `/`, así que hay que servir la carpeta (no abrir el archivo):
 
 ```bash
-git init
-git add .
-git commit -m "feat: landing page inicial Espacio Colinas Barberia"
+npx serve .            # o cualquier servidor estático
 ```
 
-### Paso 2: Crear el repositorio en GitHub y subirlo
+## Publicar
 
-1. Crea un nuevo repositorio en [GitHub](https://github.com/new) (ej. `espacio-colinas-landing`).
-2. Vincula y sube tus cambios:
+Vercel publica la rama `main` como sitio estático; no hay paso de build.
 
-```bash
-git remote add origin https://github.com/TU_USUARIO/espacio-colinas-landing.git
-git branch -M main
-git push -u origin main
-```
+## Fotos
 
-### Paso 3: Desplegar en Vercel
+Todas las fotos son del local (originales en `assets/newfotosv1/`, versiones web en `assets/img/`, sin datos GPS).
 
-1. Entra a [Vercel](https://vercel.com/) e inicia sesión con tu cuenta de GitHub.
-2. Haz clic en **"Add New..."** > **"Project"**.
-3. Selecciona tu repositorio `espacio-colinas-landing`.
-4. Deja la configuración por defecto (Framework Preset: *Other* / *Static Site*).
-5. Haz clic en **"Deploy"**.
-6. ¡Listo! En menos de 30 segundos tu sitio estará en línea con certificado SSL gratuito y URL personalizada.
+- Portada: `hero.jpg`, `hero-900.jpg` (escritorio) y `hero-m.jpg` (teléfono), recortadas para que se vean las estaciones y las sillas.
+- Cortes: `corte-*.jpg` (1000 px) y `corte-*-600.jpg`. La cuadrícula es de 4 columnas: agrega fotos de 4 en 4. Fotos de menores solo con permiso escrito de sus papás.
+- El lugar: `lugar-pasillo.jpg`, `lugar-frasco.jpg`, `lugar-silla.jpg`.
+- Cómo llegar: `fachada.jpg`.
 
----
-
-## 📁 Estructura del Proyecto
-
-```
-espaciocolinas-landing-page/
-├── index.html            # Estructura semántica, accesibilidad y SEO
-├── vercel.json           # Configuración de caché y seguridad para Vercel
-├── css/
-│   ├── variables.css     # Tokens de diseño (colores Canva, tipografías, espaciados)
-│   ├── base.css          # Reset y tipografía global
-│   ├── components.css    # Tarjetas, botones, héroe y secciones
-│   └── responsive.css    # Optimizaciones móviles
-├── js/
-│   ├── main.js           # Lógica de reserva WhatsApp y selección de servicios
-│   └── animations.js     # Animaciones suaves de scroll
-├── assets/               # Logotipos oficiales e imágenes de alta definición
-└── README.md             # Esta guía
-```
+Pendiente: un retrato por barbero y su nombre. La sección "Quién te corta" está comentada en `index.html` hasta tenerlos.

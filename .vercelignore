@@ -1,0 +1,14 @@
+# Original photos straight from the phone (large, with GPS metadata). The site uses the web exports in assets/img.
+assets/newfotosv1
+
+# Tooling and notes that are not part of the site
+.agents
+.claude
+.gemini
+.impeccable
+.taste-skill
+.shots
+skills-lock.json
+DESIGN.md
+PRODUCT.md
+BRAND_KIT.md
